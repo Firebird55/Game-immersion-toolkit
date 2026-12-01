@@ -295,8 +295,8 @@
       "license": "ordinary project LICENSE; outside the approved four-file option",
       "license_record": {
         "path": "LICENSE",
-        "bytes": 1492,
-        "canonical_lf_sha256": "1d2f36f13b16b401e4bbf81e955ea185d50c6b5de281d89915e240138b7bb396"
+        "bytes": 13829,
+        "canonical_lf_sha256": "2684098cbd7501a84c93cd947f3b32ad01eb955b20a43ad62ab4455eed4d1410"
       }
     },
     "job_active_process_limit": 1,

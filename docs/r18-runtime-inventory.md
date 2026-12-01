@@ -124,7 +124,7 @@ or **system prerequisite** decision. Apply these common rules:
 6. Produce a runtime file manifest and complete notices for shipped artifacts,
    including transitive DLLs, models, fonts, WASM and external executables.
    Existing npm notice generation is a starting point, not a Python/native SBOM.
-   Keep the project's custom attribution license separate from third-party terms.
+   Keep the project's EUPL-1.2 license separate from third-party terms.
 
 ## R19 acceptance plan
 
