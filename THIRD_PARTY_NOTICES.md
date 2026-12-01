@@ -41,7 +41,7 @@ complete. Source references: [keyring](https://pypi.org/project/keyring/25.7.0/)
 [jeepney](https://pypi.org/project/jeepney/0.9.0/),
 [cryptography](https://pypi.org/project/cryptography/50.0.2/).
 
-The Firebird55 license covers original project code only. Dependencies retain their own terms: React/React DOM (Meta, MIT), Base UI (MUI, MIT), Lucide (ISC), TypeScript (Microsoft, Apache-2.0). Package metadata and dependency distributions contain their upstream notices. Builds and consumers must retain notices for dependencies they bundle.
+The EUPL-1.2 project license covers original project code only, subject to the rights of its copyright holders. The separately licensed vendored Lexirise shared components and existing scoped GPL/BSD grants retain their terms. Dependencies retain their own terms: React/React DOM (Meta, MIT), Base UI (MUI, MIT), Lucide (ISC), TypeScript (Microsoft, Apache-2.0). Package metadata and dependency distributions contain their upstream notices. Builds and consumers must retain notices for dependencies they bundle.
 
 The component uses documented Lexirise interfaces; this repository does not redistribute Lexirise's website bundles, account data or dictionaries. Public upstream bundles inspected by the compatibility watcher remain ignored local review material.
 
@@ -110,7 +110,7 @@ project license and third-party terms remain unchanged; see the
 - Mobile QR pairing: qrcode-generator 2.0.4 (Kazuhiko Arase, MIT), jsQR 1.4.0 (Apache-2.0), and fflate 0.8.3 (MIT). Pinned runtime assets and complete notices are self-hosted in the Pages allowlist. Camera frames and pairing messages are processed on the devices.
 - NTE uses a separately downloaded UEExtractor v1.0.8.7 (SolicenTEAM, MIT; copyright 2024 Denis Solicen/Ambi) with its full notice saved beside the verified tool. Its CUE4Parse and decompression dependencies retain their own upstream terms. The toolkit-owned C# bridge calls that tool; no upstream binaries or source are bundled as project-owned code. Honkai's reviewed public 4.7 catalog is downloaded only into a private runtime cache from nairieberry/HonkaiImpactData; it is game-derived content and is not included in source or installers.
 
-JavaScript and Python dependencies retain their distribution licenses. The locked manifests identify exact dependencies; installed packages carry their upstream notices. Do not describe all repository or runtime content as covered by the Firebird55 license.
+JavaScript and Python dependencies retain their distribution licenses. The locked manifests identify exact dependencies; installed packages carry their upstream notices. Do not describe all repository or runtime content as covered by the EUPL-1.2 project license.
 
 Toolkit release bundles include THIRD_PARTY_LICENSES.txt with the complete license/notice files from the locked JavaScript dependency installation used for the build. This includes libraries bundled into the prebuilt frontend.
 

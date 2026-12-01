@@ -35,3 +35,7 @@ packaging/genshin-reader/AnimeStudio-LICENSE.txt text eol=lf
 # This complete original wheel notice uses CRLF and is an exact-byte input.
 packaging/native-codecs/licenses/capstone-LICENSE.txt -text whitespace=cr-at-eol
 packaging/native-codecs/licenses/xxhash-LICENSE.txt -text whitespace=cr-at-eol
+
+# Keep the current and historical project license identities stable across checkouts.
+LICENSE text eol=lf
+packaging/licenses/Firebird55-Attribution-1.0.txt text eol=lf
